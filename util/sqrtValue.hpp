@@ -3,8 +3,10 @@
 #include "link.h"
 #include "concept.hpp"
 
+#include <optional>
+
 //Класс для обработки корней
-template<numberRConcept T>
+TEMPLATE_NUMBERRCONCEPT
 class sqrtValue{
 public:
     typedef T value_t;

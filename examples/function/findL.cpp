@@ -1,4 +1,3 @@
-
 #include "../../function/function.hpp"
 
 #include <string>
